@@ -1,0 +1,12 @@
+# Dataset files
+/data/
+
+# Local Python files
+/.venv/
+/venv/
+__pycache__/
+*.py[cod]
+
+# Jupyter checkpoints and downloaded Keras weights
+.ipynb_checkpoints/
+/.keras/
